@@ -21,13 +21,13 @@ const LocalStrategy = require("passport-local");
 const userRouter = require("./Routes/user.js");
 const SESSION_SECRET = process.env.SESSION_SECRET;
 
-if (!MONGO_URL) {
+/* if (!MONGO_URL) {
   throw new Error("MONGO_URL is required in environment variables.");
 }
 
 if (!SESSION_SECRET) {
   throw new Error("SESSION_SECRET is required in environment variables.");
-}
+} */
 
 const dns = require("dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
